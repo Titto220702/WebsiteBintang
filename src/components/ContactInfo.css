@@ -1,0 +1,101 @@
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.info-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.info-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.info-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.phone-number {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #d4af37;
+}
+
+.info-link {
+  display: inline-block;
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.info-link:hover {
+  color: #b8941f;
+}
+
+.hours-list {
+  margin: 1rem 0;
+}
+
+.hour-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.hour-item .day {
+  font-weight: 500;
+  color: #333;
+}
+
+.hour-item .time {
+  color: #666;
+}
+
+.emergency-note {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #fef3c7;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: #92400e;
+}
+
+.emergency-note strong {
+  color: #d97706;
+}
+
+@media (max-width: 768px) {
+  .contact-info {
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  
+  .hour-item {
+    flex-direction: column;
+    gap: 0.25rem;
+    text-align: center;
+  }
+}
